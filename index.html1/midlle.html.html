@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UNDR | Authenticity Verification</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+background:#000;
+color:#fff;
+overflow:hidden;
+height:100vh;
+}
+
+/* LOADER */
+
+.loader{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#000;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+z-index:999;
+animation:hideLoader 3s forwards;
+}
+
+.loader-logo{
+font-size:4rem;
+font-weight:800;
+letter-spacing:12px;
+margin-bottom:20px;
+}
+
+.loader-text{
+color:#999;
+letter-spacing:3px;
+text-transform:uppercase;
+font-size:.9rem;
+}
+
+.line{
+width:200px;
+height:2px;
+background:#222;
+margin-top:20px;
+overflow:hidden;
+}
+
+.line::after{
+content:'';
+display:block;
+width:50%;
+height:100%;
+background:#fff;
+animation:loading 2s linear infinite;
+}
+
+@keyframes loading{
+0%{transform:translateX(-100%);}
+100%{transform:translateX(300%);}
+}
+
+@keyframes hideLoader{
+0%,85%{
+opacity:1;
+visibility:visible;
+}
+100%{
+opacity:0;
+visibility:hidden;
+}
+}
+
+/* MAIN */
+
+.container{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+animation:fadeIn 4s;
+}
+
+.card{
+max-width:800px;
+width:100%;
+padding:60px;
+border:1px solid #222;
+background:#050505;
+backdrop-filter:blur(20px);
+text-align:center;
+}
+
+.logo{
+font-size:5rem;
+font-weight:800;
+letter-spacing:15px;
+margin-bottom:20px;
+}
+
+.small{
+color:#777;
+font-size:.8rem;
+letter-spacing:4px;
+text-transform:uppercase;
+margin-bottom:15px;
+}
+
+.title{
+font-size:2rem;
+font-weight:700;
+margin-bottom:30px;
+}
+
+.verify-box{
+display:inline-block;
+padding:15px 30px;
+border:1px solid #fff;
+margin-bottom:35px;
+font-weight:600;
+letter-spacing:2px;
+}
+
+.message{
+color:#bdbdbd;
+line-height:1.9;
+font-size:1rem;
+max-width:650px;
+margin:auto;
+}
+
+.serial{
+margin-top:35px;
+padding:15px;
+border:1px solid #222;
+color:#fff;
+letter-spacing:3px;
+font-size:.9rem;
+}
+
+.socials{
+margin-top:50px;
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.socials a{
+text-decoration:none;
+color:#fff;
+padding:15px 30px;
+border:1px solid #333;
+transition:.4s;
+font-weight:500;
+}
+
+.socials a:hover{
+background:#fff;
+color:#000;
+transform:translateY(-3px);
+}
+
+.footer{
+margin-top:40px;
+color:#666;
+font-size:.8rem;
+letter-spacing:2px;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+
+@media(max-width:768px){
+
+.logo{
+font-size:3rem;
+letter-spacing:8px;
+}
+
+.card{
+padding:35px;
+}
+
+.title{
+font-size:1.5rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="loader">
+<div class="loader-logo">UNDR</div>
+<div class="loader-text">Verifying Product</div>
+<div class="line"></div>
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<div class="small">Official Product Authentication</div>
+
+<div class="logo">UNDR</div>
+
+<h1 class="title">WELCOME TO UNDR</h1>
+
+<div class="verify-box">
+AUTHENTIC PRODUCT VERIFIED
+</div>
+
+<p class="message">
+Thank you for purchasing an official UNDR garment.
+
+This page confirms that your product has successfully passed our authenticity verification process. Every genuine UNDR piece is created with a commitment to quality, originality and purpose.
+
+You are now part of a community that believes in growth, confidence and self-expression.
+
+UPLIFT • NEVER DOUBT • RISE
+</p>
+
+<div class="serial">
+SCAN ID : UNDR-2026-001
+</div>
+
+<div class="socials">
+
+
+<a href="https://www.facebook.com/share/1DfDPJ1VQF/?mibextid=wwXIfr" target="_blank">
+VIEW OUR FACEBOOK PAGE
+</a>
+
+<a href="https://wa.me/c/27814925198" target="_blank">
+VIEW OUR CATALOGUE
+</a>
+
+</div>
+
+<div class="footer">
+© 2026 UNDR. ALL RIGHTS RESERVED.
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

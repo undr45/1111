@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNDR. Final Registration</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:black;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    /* HERO */
+
+    .hero{
+      width:100%;
+      min-height:45vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:40px 20px;
+      border-bottom:2px solid white;
+      animation:fadeIn 1.5s ease;
+    }
+
+    .logo{
+      font-size:85px;
+      font-weight:900;
+      letter-spacing:10px;
+
+      text-shadow:
+      0 2px 0 #999,
+      0 4px 0 #777,
+      0 6px 0 #555,
+      0 8px 15px rgba(255,255,255,0.3);
+
+      animation:bounce 2s infinite;
+    }
+
+    .hero h1{
+      margin-top:20px;
+      font-size:45px;
+      text-transform:uppercase;
+      line-height:1.3;
+    }
+
+    .hero p{
+      margin-top:15px;
+      color:#d1d1d1;
+      letter-spacing:2px;
+      font-size:16px;
+    }
+
+    /* FORM */
+
+    .container{
+      width:100%;
+      max-width:900px;
+      margin:auto;
+      padding:60px 20px;
+    }
+
+    form{
+      background:#111;
+      border:2px solid white;
+      border-radius:25px;
+      padding:40px;
+      animation:slideUp 1s ease;
+    }
+
+    .section-title{
+      font-size:30px;
+      margin-bottom:30px;
+      text-align:center;
+      text-transform:uppercase;
+    }
+
+    .input-box{
+      margin-bottom:20px;
+    }
+
+    .input-box label{
+      display:block;
+      margin-bottom:10px;
+      font-size:17px;
+      font-weight:bold;
+    }
+
+    .input-box input{
+      width:100%;
+      padding:16px;
+      border:none;
+      border-radius:12px;
+      outline:none;
+      font-size:16px;
+      background:white;
+      color:black;
+      transition:0.3s;
+    }
+
+    .input-box input:focus{
+      transform:scale(1.02);
+    }
+
+    .participants{
+      margin-top:20px;
+    }
+
+    .participant-card{
+      background:#1a1a1a;
+      border:1px solid white;
+      border-radius:18px;
+      padding:20px;
+      margin-bottom:20px;
+      transition:0.4s;
+    }
+
+    .participant-card:hover{
+      transform:translateY(-5px);
+      box-shadow:0 0 15px rgba(255,255,255,0.2);
+    }
+
+    .participant-card h3{
+      margin-bottom:15px;
+      text-transform:uppercase;
+    }
+
+    .requirements{
+      background:white;
+      color:black;
+      padding:25px;
+      border-radius:20px;
+      margin-bottom:35px;
+    }
+
+    .requirements h2{
+      margin-bottom:15px;
+      font-size:28px;
+    }
+
+    .requirements p{
+      line-height:1.8;
+      font-size:16px;
+    }
+
+    .btn{
+      width:100%;
+      padding:18px;
+      border:none;
+      border-radius:15px;
+      background:white;
+      color:black;
+      font-size:20px;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.4s;
+      margin-top:20px;
+    }
+
+    .btn:hover{
+      background:black;
+      color:white;
+      border:2px solid white;
+      transform:scale(1.03);
+      box-shadow:0 0 20px white;
+    }
+
+    /* ANIMATIONS */
+
+    @keyframes bounce{
+
+      0%,100%{
+        transform:translateY(0);
+      }
+
+      50%{
+        transform:translateY(-12px);
+      }
+
+    }
+
+    @keyframes fadeIn{
+
+      from{
+        opacity:0;
+      }
+
+      to{
+        opacity:1;
+      }
+
+    }
+
+    @keyframes slideUp{
+
+      from{
+        transform:translateY(80px);
+        opacity:0;
+      }
+
+      to{
+        transform:translateY(0);
+        opacity:1;
+      }
+
+    }
+
+    @media(max-width:768px){
+
+      .logo{
+        font-size:55px;
+      }
+
+      .hero h1{
+        font-size:30px;
+      }
+
+      form{
+        padding:25px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="logo">
+      UNDR.
+    </div>
+
+    <h1>
+      FINAL REGISTRATION
+    </h1>
+
+    <p>
+      KOKAME POOL PARTY EVENT • 03 OCTOBER 2026
+    </p>
+
+  </section>
+
+
+  <!-- FORM SECTION -->
+
+  <div class="container">
+
+    <!-- REQUIREMENTS -->
+
+    <div class="requirements">
+
+      <h2>Competition Requirements</h2>
+
+      <p>
+        • Competition Venue: Kokame Pool Party Event <br><br>
+
+        • Date: 03 October 2026 <br><br>
+
+        • Each group must register 5 participants and one group name. <br><br>
+
+        • Every participant contributes R25 to enter the competition. <br><br>
+
+        • send direct WhatsApp messege to proceed, 0814925198 your group will receive an access code. <br><br>
+
+        • Registration will NOT continue without a valid access code.
+      </p>
+
+    </div>
+
+
+    <!-- FORM -->
+
+    <form>
+
+      <div class="section-title">
+        Group Registration Form
+      </div>
+
+      <!-- GROUP NAME -->
+
+      <div class="input-box">
+        <label>Group Name</label>
+        <input type="text" required>
+      </div>
+
+      <!-- PARTICIPANTS -->
+
+      <div class="participants">
+
+        <!-- PARTICIPANT 1 -->
+
+        <div class="participant-card">
+
+          <h3>Participant 1</h3>
+
+          <div class="input-box">
+            <label>Full Name</label>
+            <input type="text" required>
+          </div>
+
+          <div class="input-box">
+            <label>WhatsApp Number</label>
+            <input type="tel" required>
+          </div>
+
+          <div class="input-box">
+            <label>Email Address</label>
+            <input type="email" required>
+          </div>
+
+        </div>
+
+
+        <!-- PARTICIPANT 2 -->
+
+        <div class="participant-card">
+
+          <h3>Participant 2</h3>
+
+          <div class="input-box">
+            <label>Full Name</label>
+            <input type="text" required>
+          </div>
+
+          <div class="input-box">
+            <label>WhatsApp Number</label>
+            <input type="tel" required>
+          </div>
+
+          <div class="input-box">
+            <label>Email Address</label>
+            <input type="email" required>
+          </div>
+
+        </div>
+
+
+        <!-- PARTICIPANT 3 -->
+
+        <div class="participant-card">
+
+          <h3>Participant 3</h3>
+
+          <div class="input-box">
+            <label>Full Name</label>
+            <input type="text" required>
+          </div>
+
+          <div class="input-box">
+            <label>WhatsApp Number</label>
+            <input type="tel" required>
+          </div>
+
+          <div class="input-box">
+            <label>Email Address</label>
+            <input type="email" required>
+          </div>
+
+        </div>
+
+
+        <!-- PARTICIPANT 4 -->
+
+        <div class="participant-card">
+
+          <h3>Participant 4</h3>
+
+          <div class="input-box">
+            <label>Full Name</label>
+            <input type="text" required>
+          </div>
+
+          <div class="input-box">
+            <label>WhatsApp Number</label>
+            <input type="tel" required>
+          </div>
+
+          <div class="input-box">
+            <label>Email Address</label>
+            <input type="email" required>
+          </div>
+
+        </div>
+
+
+        <!-- PARTICIPANT 5 -->
+
+        <div class="participant-card">
+
+          <h3>Participant 5</h3>
+
+          <div class="input-box">
+            <label>Full Name</label>
+            <input type="text" required>
+          </div>
+
+          <div class="input-box">
+            <label>WhatsApp Number</label>
+            <input type="tel" required>
+          </div>
+
+          <div class="input-box">
+            <label>Email Address</label>
+            <input type="email" required>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- ACCESS CODE -->
+
+      <div class="input-box">
+        <label>Access Code</label>
+        <input type="password" placeholder="Enter Access Code" required>
+      </div>
+
+
+      <!-- BUTTON -->
+
+      <button class="btn">
+        COMPLETE REGISTRATION
+      </button>
+
+    </form>
+
+  </div>
+
+</body>
+</html>
